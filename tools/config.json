@@ -1,0 +1,33 @@
+{
+ "n": 3467,
+ "name": "Compost & Soil Sowing Calendar",
+ "function": "turns a sowing day for compost bins into germination, harvest and succession dates",
+ "palette": "#b45309",
+ "layout": "grid",
+ "port": 34670,
+ "defaults": [
+  60.0,
+  7.0,
+  60.0,
+  14.0
+ ],
+ "result": [
+  67.0,
+  120.0,
+  74.0,
+  53.0
+ ],
+ "inputs": [
+  "Sowing day of year (1-365)",
+  "Germination (days)",
+  "Days to harvest",
+  "Succession interval (days)"
+ ],
+ "outputs": [
+  "Germination day",
+  "Harvest day",
+  "Next sowing day",
+  "Season length (days)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 96 #b4530930 62 48 48 60 48 #b4530972 48 90 62 96 96Z\" fill=\"#b45309\"/><path d=\"M60 48 #b4530958 34 48 26 36 26 M60 48 #b4530964 34 76 28 88 30\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"6\"/></svg>"
+}
