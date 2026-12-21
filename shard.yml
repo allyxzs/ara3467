@@ -1,0 +1,10 @@
+name: ara3467
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Compost & Soil Sowing Calendar — turns a sowing day for compost bins into germination, harvest and succession dates (ARA 3467, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3467:
+    main: src/main.cr
